@@ -1,6 +1,6 @@
-# Oni Automate Community
+# Karakuri Community
 
-Shared flows for [Oni Automate](https://github.com/OniRyuk/oni-automate).
+Shared flows for Karakuri (formerly Oni Automate), the Android automation app — your phone, on strings. Source:(https://github.com/OniRyuk/oni-automate).
 
 ## Rules — non-harmful only
 - **Safe actions only:** notification, toast, open app, open website, vibrate, flashlight.
