@@ -1,0 +1,21 @@
+{
+  "name": "Battery saver nudge",
+  "description": "Pop-up when battery drops under 30%.",
+  "author": "OniRyuk",
+  "trigger": 1,
+  "triggerVal": "30",
+  "action": 1,
+  "a1": "Battery under 30% (%BATT%) \u2014 ease up or plug in.",
+  "a2": "",
+  "actions": [
+    {
+      "action": 1,
+      "a1": "Battery under 30% (%BATT%) \u2014 ease up or plug in.",
+      "a2": "",
+      "a3": "",
+      "cond": 0,
+      "condVal": ""
+    }
+  ],
+  "downloads": 0
+}

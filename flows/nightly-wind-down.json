@@ -1,0 +1,21 @@
+{
+  "name": "Nightly wind-down",
+  "description": "10 PM reminder to wind down.",
+  "author": "OniRyuk",
+  "trigger": 0,
+  "triggerVal": "22:00",
+  "action": 0,
+  "a1": "Wind down",
+  "a2": "Screens down soon. Rest up.",
+  "actions": [
+    {
+      "action": 0,
+      "a1": "Wind down",
+      "a2": "Screens down soon. Rest up.",
+      "a3": "",
+      "cond": 0,
+      "condVal": ""
+    }
+  ],
+  "downloads": 0
+}

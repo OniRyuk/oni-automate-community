@@ -1,0 +1,29 @@
+{
+  "name": "Hydration and stretch",
+  "description": "Hourly pop-up plus a buzz to move.",
+  "author": "OniRyuk",
+  "trigger": 5,
+  "triggerVal": "60",
+  "action": 1,
+  "a1": "Water + stretch break.",
+  "a2": "",
+  "actions": [
+    {
+      "action": 1,
+      "a1": "Water + stretch break.",
+      "a2": "",
+      "a3": "",
+      "cond": 0,
+      "condVal": ""
+    },
+    {
+      "action": 4,
+      "a1": "",
+      "a2": "",
+      "a3": "",
+      "cond": 0,
+      "condVal": ""
+    }
+  ],
+  "downloads": 0
+}

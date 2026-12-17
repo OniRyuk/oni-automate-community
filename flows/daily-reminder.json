@@ -1,0 +1,21 @@
+{
+  "name": "Daily reminder",
+  "description": "9 AM reminder \u2014 edit the text to yours.",
+  "author": "OniRyuk",
+  "trigger": 0,
+  "triggerVal": "09:00",
+  "action": 0,
+  "a1": "Reminder",
+  "a2": "Edit this text \u2014 meds, call, whatever you need.",
+  "actions": [
+    {
+      "action": 0,
+      "a1": "Reminder",
+      "a2": "Edit this text \u2014 meds, call, whatever you need.",
+      "a3": "",
+      "cond": 0,
+      "condVal": ""
+    }
+  ],
+  "downloads": 0
+}

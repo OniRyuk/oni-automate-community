@@ -1,0 +1,21 @@
+{
+  "name": "Low battery Settings",
+  "description": "Opens Settings when battery drops under 15%.",
+  "author": "OniRyuk",
+  "trigger": 1,
+  "triggerVal": "15",
+  "action": 2,
+  "a1": "com.android.settings",
+  "a2": "Settings",
+  "actions": [
+    {
+      "action": 2,
+      "a1": "com.android.settings",
+      "a2": "Settings",
+      "a3": "",
+      "cond": 0,
+      "condVal": ""
+    }
+  ],
+  "downloads": 0
+}

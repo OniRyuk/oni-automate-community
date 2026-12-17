@@ -1,0 +1,37 @@
+{
+  "name": "Evening routine",
+  "description": "9:30 PM buzz, pause, then a goodnight notification.",
+  "author": "OniRyuk",
+  "trigger": 0,
+  "triggerVal": "21:30",
+  "action": 4,
+  "a1": "",
+  "a2": "",
+  "actions": [
+    {
+      "action": 4,
+      "a1": "",
+      "a2": "",
+      "a3": "",
+      "cond": 0,
+      "condVal": ""
+    },
+    {
+      "action": 8,
+      "a1": "2",
+      "a2": "",
+      "a3": "",
+      "cond": 0,
+      "condVal": ""
+    },
+    {
+      "action": 0,
+      "a1": "Evening routine",
+      "a2": "Plug in, set tomorrow's alarm, rest.",
+      "a3": "",
+      "cond": 0,
+      "condVal": ""
+    }
+  ],
+  "downloads": 0
+}

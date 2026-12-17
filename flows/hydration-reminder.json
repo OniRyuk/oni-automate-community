@@ -1,0 +1,21 @@
+{
+  "name": "Hydration reminder",
+  "description": "Drink-water pop-up every hour.",
+  "author": "OniRyuk",
+  "trigger": 5,
+  "triggerVal": "60",
+  "action": 1,
+  "a1": "Drink some water.",
+  "a2": "",
+  "actions": [
+    {
+      "action": 1,
+      "a1": "Drink some water.",
+      "a2": "",
+      "a3": "",
+      "cond": 0,
+      "condVal": ""
+    }
+  ],
+  "downloads": 0
+}
