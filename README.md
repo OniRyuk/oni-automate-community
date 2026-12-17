@@ -4,7 +4,7 @@ Shared flows for Karakuri (formerly Oni Automate), the Android automation app �
 
 ## Rules — non-harmful only
 - **Safe actions only:** notification, toast, open app, open website, vibrate, flashlight.
-- **No shell commands. No Termux commands.** The app blocks them on upload and on import.
+- **No shell, Termux, HTTP, and run-flow commands. No Termux commands.** The app blocks them on upload and on import.
 - No dangerous text patterns (the app scans for things like `rm -rf`, `curl|sh`, `su`, `chmod`, `pm uninstall`, `settings put`).
 - URLs must be plain and honest — the full URL is shown before anyone installs.
 - One JSON file per flow in `flows/`, named like `low-battery-alert.json`.
