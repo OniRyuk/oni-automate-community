@@ -1,0 +1,11 @@
+{
+  "name": "Full charge alert",
+  "description": "Notification when battery passes 95%.",
+  "author": "OniRyuk",
+  "trigger": 2,
+  "triggerVal": "95",
+  "action": 0,
+  "a1": "Almost full",
+  "a2": "You can unplug.",
+  "downloads": 0
+}

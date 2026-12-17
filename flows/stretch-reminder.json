@@ -1,0 +1,11 @@
+{
+  "name": "Stretch reminder",
+  "description": "Buzz every hour to move around.",
+  "author": "OniRyuk",
+  "trigger": 5,
+  "triggerVal": "60",
+  "action": 4,
+  "a1": "",
+  "a2": "",
+  "downloads": 0
+}

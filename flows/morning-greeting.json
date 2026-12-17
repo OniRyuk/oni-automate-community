@@ -1,0 +1,11 @@
+{
+  "name": "Morning greeting",
+  "description": "A good-morning notification at 8 AM.",
+  "author": "OniRyuk",
+  "trigger": 0,
+  "triggerVal": "08:00",
+  "action": 0,
+  "a1": "Good morning",
+  "a2": "New day. Let's get it.",
+  "downloads": 0
+}

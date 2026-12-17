@@ -1,0 +1,11 @@
+{
+  "name": "Charging toast",
+  "description": "Quick pop-up when the charger goes in.",
+  "author": "OniRyuk",
+  "trigger": 3,
+  "triggerVal": "",
+  "action": 1,
+  "a1": "Charging",
+  "a2": "",
+  "downloads": 0
+}

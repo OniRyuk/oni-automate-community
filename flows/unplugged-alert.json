@@ -1,0 +1,11 @@
+{
+  "name": "Unplugged alert",
+  "description": "Know when the charger comes out.",
+  "author": "OniRyuk",
+  "trigger": 4,
+  "triggerVal": "",
+  "action": 0,
+  "a1": "Charger unplugged",
+  "a2": "Running on battery.",
+  "downloads": 0
+}

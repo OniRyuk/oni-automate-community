@@ -1,0 +1,11 @@
+{
+  "name": "Low battery alert",
+  "description": "Heads-up before your phone dies.",
+  "author": "OniRyuk",
+  "trigger": 1,
+  "triggerVal": "20",
+  "action": 0,
+  "a1": "Battery low",
+  "a2": "Plug in soon.",
+  "downloads": 0
+}
